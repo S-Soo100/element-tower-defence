@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9082b5db99d1d49f88ec085b16ea5c78, type: 3}
+  m_Name: TowerData_Cannon
+  m_EditorClassIdentifier: Assembly-CSharp::TowerData
+  towerName: Cannon
+  cost: 40
+  damage: 25
+  attackSpeed: 1.5
+  range: 2.5
+  isAOE: 1
+  aoeRadius: 1
+  canTargetFlying: 0
+  slowPercent: 0
+  slowDuration: 0
+  sprite: {fileID: 21300000, guid: 5cc9af6d38b26411eab5599e71fda038, type: 3}
+  projectilePrefab: {fileID: 4473167593918610255, guid: d58909388174a403ead38350add78d7c, type: 3}

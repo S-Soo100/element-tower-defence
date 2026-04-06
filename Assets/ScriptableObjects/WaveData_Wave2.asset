@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d8a3deadbe2ed44dfbc93d6f8d83e887, type: 3}
+  m_Name: WaveData_Wave2
+  m_EditorClassIdentifier: Assembly-CSharp::WaveData
+  spawnEntries:
+  - enemyData: {fileID: 11400000, guid: 7d59d0f72c4514a20b4dfd3ca94f89eb, type: 2}
+    count: 4
+    interval: 1
+    waitTime: 0
+  - enemyData: {fileID: 11400000, guid: 9b10a7f523556450d874e7a7ff0fe3c1, type: 2}
+    count: 3
+    interval: 1.5
+    waitTime: 0
+  - enemyData: {fileID: 0}
+    count: 0
+    interval: 0
+    waitTime: 3
+  - enemyData: {fileID: 11400000, guid: c0fe6dc6610274ac78a8fc8d8eeea105, type: 2}
+    count: 3
+    interval: 2
+    waitTime: 0
+  - enemyData: {fileID: 11400000, guid: 7d59d0f72c4514a20b4dfd3ca94f89eb, type: 2}
+    count: 4
+    interval: 1
+    waitTime: 0
+  - enemyData: {fileID: 11400000, guid: 9b10a7f523556450d874e7a7ff0fe3c1, type: 2}
+    count: 2
+    interval: 1.5
+    waitTime: 0
+  - enemyData: {fileID: 0}
+    count: 0
+    interval: 0
+    waitTime: 5
+  - enemyData: {fileID: 11400000, guid: 50889500858dd4c71a093f879c9d3129, type: 2}
+    count: 1
+    interval: 0
+    waitTime: 0
+  bonusGold: 0
